@@ -4,5 +4,4 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+'이만한 대화 상대가 없다'라는 말을 들을 때 큰 기쁨을 느낍니다.
